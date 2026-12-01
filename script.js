@@ -21,6 +21,11 @@
       byId('profile-headline').textContent.replace(/\s+/g, ' ').trim(),
       byId('profile-summary').textContent,
       ...Array.from(document.querySelectorAll('.hero-education strong'), node => node.textContent),
+      ...Array.from(document.querySelectorAll('.career-row'), row => [
+        row.querySelector('.career-period').textContent,
+        row.querySelector('.career-organization').textContent,
+        row.querySelector('.career-role').textContent
+      ].join(' · ')),
       document.querySelector('link[rel="canonical"]').href
     ].join('\n');
     try {
@@ -33,11 +38,12 @@
 
   const links = Array.from(document.querySelectorAll('.site-nav a'));
   const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  const header = document.querySelector('.site-header');
   let frame = 0;
   function updateNavigation() {
     frame = 0;
-    const edge = document.querySelector('.site-header').offsetHeight + 32;
-    let current = sections[0].id;
+    const edge = header.offsetHeight + 32;
+    let current = null;
     for (const section of sections) {
       if (section.getBoundingClientRect().top <= edge) current = section.id;
     }
@@ -48,7 +54,14 @@
     }
   }
   const queueNavigation = () => {if (!frame) frame=requestAnimationFrame(updateNavigation);};
+  const updateHeaderOffset = () => {
+    document.documentElement.style.setProperty('--header-offset', header.offsetHeight + 'px');
+    queueNavigation();
+  };
   addEventListener('scroll', queueNavigation, {passive:true});
-  addEventListener('resize', queueNavigation);
+  addEventListener('resize', updateHeaderOffset);
+  if ('ResizeObserver' in window) new ResizeObserver(updateHeaderOffset).observe(header);
+  if (document.fonts) document.fonts.ready.then(queueNavigation);
+  updateHeaderOffset();
   updateNavigation();
 })();
