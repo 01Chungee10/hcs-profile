@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-02",
+  "canonicalUrl": "https://01chungee10.github.io/hcs-profile/",
+  "profile": {
+    "name": "한충석",
+    "field": "HRD · PEOPLE ANALYTICS · AI",
+    "headline": "학습 설계와 데이터 분석,\n생성형 AI의 실무 적용",
+    "summary": "교육의 요구분석·설계·운영·평가와 조직문화 분석을 연결하는 실무·연구 활동. 생성형 AI를 활용한 업무 개선과 학습 경험 설계에 집중.",
+    "education": [
+      {
+        "institution": "서울대학교",
+        "degree": "산업인력개발학 박사과정",
+        "period": "2025.09–현재",
+        "status": "재학"
+      },
+      {
+        "institution": "서울대학교",
+        "degree": "산업인력개발학 석사",
+        "period": "2021.03–2023.08",
+        "status": "졸업"
+      }
+    ],
+    "focus": [
+      {
+        "title": "교육 설계·평가",
+        "description": "수행 문제와 학습 요구를 분석하고 교육 목표·활동·평가를 연결."
+      },
+      {
+        "title": "조직문화·People Analytics",
+        "description": "조직·개인·시계열 자료를 함께 검토하고 분석 결과를 현업의 판단과 연결."
+      },
+      {
+        "title": "AI 기반 업무·학습 설계",
+        "description": "콘텐츠 제작, 교육 운영, 데이터 분석을 재현 가능한 실무 과정으로 구성."
+      }
+    ],
+    "research": "경력개발과 조직학습을 중심으로 연구와 현장 적용을 연결.",
+    "employment": "현대제철 재직",
+    "github": "https://github.com/01Chungee10?tab=repositories&type=public"
+  },
+  "talks": [
+    {
+      "date": "2026-11-06",
+      "host": "Offpiste · ACG · 티타임즈",
+      "event": "PA | AI Connect 2026",
+      "title": "조직문화, 다양한 시선에서 살펴보다",
+      "description": "조직문화 진단 자료를 조직·개인·시계열 관점에서 분석하고 현업의 해석과 연결한 사례 발표.",
+      "evidence": "공식 행사 안내·행사 보도",
+      "links": [
+        {
+          "label": "공식 행사 안내",
+          "url": "https://www.offpiste.ai/paai2026"
+        },
+        {
+          "label": "행사 보도",
+          "url": "https://www.mt.co.kr/society/2026/11/06/2026110613570747994"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "host": "한국인사관리협회",
+      "event": "HRD 부문 AI 활용 세미나",
+      "title": "생성형 AI를 활용한 교육과정 기획 사례 및 운영 실습",
+      "description": "교육과정 기획, 교육 운영 챗봇, 후속 지원 메시지, 교육 데이터 분석의 활용 사례와 실습.",
+      "evidence": "기존 프로필·본인 확인·공개 후기",
+      "links": [
+        {
+          "label": "주최기관 과정 안내",
+          "url": "https://insabank.com/seminar/1212"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "host": "이데일리",
+      "event": "HR AFTER AI 2026",
+      "title": "제조업 HR이 AI를 만났을 때: 자동화를 넘어, 문화의 힘으로",
+      "description": "AI 도입을 조직문화와 일하는 방식의 변화로 연결하는 제조업 HR 사례 발표·대담.",
+      "evidence": "공식 행사 안내·발표 보도",
+      "links": [
+        {
+          "label": "공식 행사 안내",
+          "url": "https://hrai.edaily.co.kr/"
+        },
+        {
+          "label": "발표 보도",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04811766645510256"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "host": "한국인사관리협회",
+      "event": "HRD 부문의 AI 활용 세미나",
+      "title": "HRD 부문의 효과적인 AI 활용 방안",
+      "description": "교육 운영 챗봇·웹페이지, 리더십 교육 후속 지원, 교육 데이터 수집·분석·보고 실습.",
+      "evidence": "기존 프로필·본인 확인",
+      "links": [
+        {
+          "label": "주최기관 과정 안내",
+          "url": "https://insabank.com/seminar/1179"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-13",
+      "host": "한국인사관리협회",
+      "event": "HRD 담당자를 위한 AI skill-up 세미나",
+      "title": "AI 기반의 일하는 방식 혁신 사례",
+      "description": "교육과정 문의 대응, 리더십 코칭 가이드, 반응평가 데이터 처리와 팀장 교육 사례 공유.",
+      "evidence": "기존 프로필·본인 확인",
+      "links": [
+        {
+          "label": "주최기관 과정 안내",
+          "url": "https://insabank.com/seminar/1142"
+        }
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "personnel-2026-10",
+      "date": "2026-10",
+      "title": "AI 에이전트 위임, HR 조직설계자로",
+      "subtitle": "",
+      "publication": "월간 인사관리",
+      "section": "",
+      "pages": "66–69",
+      "author": "한충석",
+      "type": "기고",
+      "evidence": "발행본 확인",
+      "url": null
+    },
+    {
+      "id": "hrd-review-2026-10",
+      "date": "2026-10",
+      "title": "우리는 왜 AI를 쓰고 있는가",
+      "subtitle": "오늘도 AI를 쓰는 내가 나에게 보내는 프롬프트",
+      "publication": "월간HRD",
+      "section": "HRD REVIEW",
+      "pages": "132–133",
+      "author": "한충석",
+      "type": "기고",
+      "evidence": "발행본 확인",
+      "url": null
+    }
+  ],
+  "coverage": [
+    {
+      "date": "2026-11-24",
+      "issue": "2026년 12월호",
+      "publication": "HR Insight",
+      "title": "HR, AI로 새로운 가치를 만들어가다!",
+      "description": "PA | AI Connect 발표 소개. 조직문화 자료의 AI 분석과 사람의 검증을 다룬 발표 내용 수록.",
+      "type": "관련 보도",
+      "url": "https://www.hrinsight.co.kr/view/view.asp?bi_pidx=39731&in_cate=115"
+    }
+  ],
+  "projects": [
+    {
+      "name": "HRDLecture",
+      "title": "HRD 업무 전 과정 실습",
+      "description": "요구분석·교육 설계·콘텐츠 제작·운영·평가를 하나의 시나리오로 연결한 강의와 실습 자료.",
+      "topics": [
+        "HRD·AI",
+        "데이터 분석"
+      ],
+      "repository": "https://github.com/01Chungee10/HRDLecture",
+      "demo": "https://01chungee10.github.io/HRDLecture/"
+    },
+    {
+      "name": "skills-and-credentials",
+      "title": "숙련은 어떻게 자격이 되는가",
+      "description": "독일·호주·미국 직업교육훈련사의 제도와 학습을 사료·비교·3D 장면으로 설명하는 웹 전시.",
+      "topics": [
+        "직업교육훈련사",
+        "인터랙티브 전시"
+      ],
+      "repository": "https://github.com/01Chungee10/skills-and-credentials",
+      "demo": "https://01chungee10.github.io/skills-and-credentials/"
+    },
+    {
+      "name": "vet-history-rehearsal",
+      "title": "발표와 사료 읽기 워크북",
+      "description": "직업교육훈련사 발표 자료, 낭독 대본, 참고문헌과 읽을 대목을 함께 탐색하는 학습 공간.",
+      "topics": [
+        "연구·학습",
+        "자료 탐색"
+      ],
+      "repository": "https://github.com/01Chungee10/vet-history-rehearsal",
+      "demo": "https://01chungee10.github.io/vet-history-rehearsal/"
+    },
+    {
+      "name": "the-sound-atlas-web",
+      "title": "17세기 음악 학습 아틀라스",
+      "description": "1600–1700년 여덟 지역의 음악을 연표·사료·연주와 연결한 한국어 학습 사이트.",
+      "topics": [
+        "학습 콘텐츠",
+        "디지털 인문학"
+      ],
+      "repository": "https://github.com/01Chungee10/the-sound-atlas-web",
+      "demo": "https://01chungee10.github.io/the-sound-atlas-web/"
+    }
+  ]
+}
